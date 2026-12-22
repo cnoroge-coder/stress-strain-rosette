@@ -306,32 +306,4 @@ The reference calculations use unrounded intermediate values where possible. Dis
 
 ---
 
-## 6. Application Features
-
-* **Stress Analysis:** Accepts in-plane normal and shear stresses and calculates principal stresses, principal directions, maximum in-plane shear, and stresses on an arbitrarily oriented plane.
-* **Stress Visualisation:** Displays Mohr's circle and a rotated stress element to help interpret stress transformations.
-* **Strain Rosette Analysis:** Supports rectangular and delta rosette configurations and recovers the in-plane strain components from three gauge measurements.
-* **Principal Strain Analysis:** Calculates principal strains and their orientations.
-* **Strain-to-Stress Conversion:** Uses Young's modulus and Poisson's ratio to calculate the corresponding plane-stress components.
-* **Validation:** Provides four reference scenarios for checking stress and strain calculations.
-
----
-
-## 7. Limitations
-
-The application is an educational analysis tool based on classical two-dimensional elasticity theory. Its results depend on the accuracy of the supplied measurements, material properties, gauge orientations, and modelling assumptions.
-
-In particular:
-* The strain-to-stress conversion is valid under the stated isotropic, linear-elastic plane-stress assumptions.
-* The application does not perform finite element analysis.
-* It does not model three-dimensional stress states.
-* It does not account for material yielding, plasticity, or nonlinear behaviour.
-* Its validation cases cover representative reference scenarios rather than every possible combination of inputs.
-
-For real engineering applications, results should be checked against appropriate analytical methods, experimental measurements, or validated engineering software.
-
----
-
-## 8. Conclusion
-
-The project demonstrates the application of two-dimensional stress transformation, Mohr's circle, strain rosette analysis, principal strain determination, and isotropic plane-stress constitutive relationships in an interactive web application. The four independently calculated reference scenarios provide a basis for verifying the mathematical implementation of the application and demonstrating the correctness of its principal calculations.
+in determination, and isotropic plane-stress constitutive relationships in an interactive web application. The four independently calculated reference scenarios provide a basis for verifying the mathematical implementation of the application and demonstrating the correctness of its principal calculations.
