@@ -292,18 +292,4 @@ This case validates rectangular rosette strain recovery, principal strain calcul
 | Minor principal stress ($\sigma_2$) | $7.4215\text{ MPa}$ |
 
 This case validates the delta rosette strain recovery equations and the subsequent principal stress calculations.
-
-### 5.5 Validation Method
-
-The four reference cases were calculated independently using the mathematical relationships documented in this README. The validation process consists of:
-1. Supplying the specified input values.
-2. Calculating the expected results independently.
-3. Running the same inputs through the application.
-4. Comparing the application's outputs with the expected reference values.
-5. Checking whether the differences fall within the application's numerical tolerance.
-
-The reference calculations use unrounded intermediate values where possible. Displayed values are rounded to four decimal places. A successful validation indicates that the application reproduces the expected results for the tested scenarios. It does not establish correctness for every possible input or replace experimental verification.
-
 ---
-
-in determination, and isotropic plane-stress constitutive relationships in an interactive web application. The four independently calculated reference scenarios provide a basis for verifying the mathematical implementation of the application and demonstrating the correctness of its principal calculations.
