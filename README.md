@@ -325,10 +325,3 @@ $$
 | Major principal stress ($\sigma_1$) | $62.2303\text{ MPa}$ | $62.2303\text{ MPa}$ | PASS | 
 | Minor principal stress ($\sigma_2$) | $7.4215\text{ MPa}$ | $7.4215\text{ MPa}$ | PASS | 
 
-## 6. Limitations
-
-* Valid only under isotropic, linear-elastic plane-stress assumptions.
-
-* Does not perform finite element analysis or model 3D stress states.
-
-* Does not account for plasticity, anisotropy, thermal strain, or gauge installation errors.
