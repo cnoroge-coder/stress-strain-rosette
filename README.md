@@ -292,4 +292,5 @@ This case validates rectangular rosette strain recovery, principal strain calcul
 | Minor principal stress ($\sigma_2$) | $7.4215\text{ MPa}$ |
 
 This case validates the delta rosette strain recovery equations and the subsequent principal stress calculations.
+
 ---
