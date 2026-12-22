@@ -28,16 +28,10 @@ The application uses the following input components:
 * $\tau_{xy}$: In-plane shear stress.
 * $\theta$: Orientation of the plane's outward normal measured from the positive $x$-axis.
 
-**Average normal stress:**
-$$\sigma_{\text{avg}} = \frac{\sigma_x + \sigma_y}{2}$$
-
-**Mohr's circle radius (maximum in-plane shear stress):**
-$$R = \tau_{\max} = \sqrt{\left(\frac{\sigma_x - \sigma_y}{2}\right)^2 + \tau_{xy}^2}$$
-
-**Principal stresses** (where $\sigma_1$ is the major principal stress and $\sigma_2$ is the minor principal stress):
-$$\sigma_1 = \sigma_{\text{avg}} + R$$
-$$\sigma_2 = \sigma_{\text{avg}} - R$$
-
+Average normal stress:
+$$\sigma_{\text{avg}} = \frac{\sigma_x + \sigma_y}{2}$$Mohr's circle radius (maximum in-plane shear stress):
+$$R = \tau_{\max} = \sqrt{\left(\frac{\sigma_x - \sigma_y}{2}\right)^2 + \tau_{xy}^2}$$Principal stresses (where $\sigma_1$ is the major principal stress and $\sigma_2$ is the minor principal stress):
+$$\sigma_1 = \sigma_{\text{avg}} + R$$$$\sigma_2 = \sigma_{\text{avg}} - R$$
 **Principal stress orientation:**
 $$\theta_p = \frac{1}{2}\operatorname{atan2}(2\tau_{xy},\, \sigma_x - \sigma_y)$$
 
