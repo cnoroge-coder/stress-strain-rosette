@@ -22,7 +22,6 @@ The application provides tools for:
 
 * Validating calculations against independently calculated reference cases.
 
-The application is intended for educational and engineering analysis of two-dimensional stress and strain states.
 
 ## 2. Equations Used
 
